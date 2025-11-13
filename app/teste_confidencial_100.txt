@@ -1,0 +1,94 @@
+ACORDO DE CONFIDENCIALIDADE MÚTUA (NDA)
+"Projeto Fênix"
+
+Este Acordo de Confidencialidade ("Acordo") é celebrado em 11 de novembro de 2025,
+ENTRE:
+EMPRESA ALFA S.A., sociedade anônima, CNPJ 12.345.678/0001-99 ("Parte Reveladora A"),
+E
+EMPRESA BETA LTDA., sociedade limitada, CNPJ 98.765.432/0001-11 ("Parte Reveladora B").
+(Ambas referidas individualmente como "Parte" e conjuntamente como "Partes")
+
+CONSIDERANDO que as Partes pretendem avaliar uma possível transação comercial ("Transação");
+CONSIDERANDO que, para avaliar a Transação, as Partes podem revelar Informações Confidenciais;
+AS PARTES ACORDAM O SEGUINTE:
+
+CLÁUSULA 1: DEFINIÇÃO DE INFORMAÇÃO CONFIDENCIAL
+1.1. "Informação Confidencial" significa toda e qualquer informação, em qualquer forma (oral, escrita, eletrônica), revelada por uma Parte ("Parte Reveladora") à outra Parte ("Parte Receptora"), que seja designada como "confidencial", "sigilosa" ou "restrita", ou que, pela sua natureza, deva ser considerada confidencial.
+
+1.2. Informação Confidencial inclui, mas não se limita a:
+(a) Segredos comerciais, know-how, processos e fórmulas;
+(b) Planos de negócios, estratégias de marketing e projeções financeiras;
+(c) Listas de clientes, informações de fornecedores e dados de funcionários;
+(d) Dados pessoais sensíveis (nos termos da LGPD - Lei Geral de Proteção de Dados);
+(e) Balanços financeiros, demonstrativos de resultados e informações de valuation;
+(f) O próprio fato de que as negociações da Transação estão ocorrendo.
+(g) Qualquer análise, relatório ou memorando preparado pela Parte Receptora que contenha Informação Confidencial.
+
+CLÁUSULA 2: OBRIGAÇÕES DA PARTE RECEPTORA
+2.1. A Parte Receptora concorda em manter todas as Informações Confidenciais em sigilo absoluto.
+2.2. A Parte Receptora se compromete a não revelar, divulgar ou disseminar as Informações Confidenciais a terceiros.
+2.3. O acesso às Informações Confidenciais será restrito aos funcionários e consultores da Parte Receptora que tenham a estrita necessidade de conhecê-las ("Need-to-Know").
+2.4. A Parte Receptora informará seus funcionários e consultores sobre a natureza sigilosa das informações.
+2.5. A Parte Receptora será responsável por qualquer violação deste Acordo por seus funcionários ou consultores.
+
+CLÁUSULA 3: EXCEÇÕES AO SIGILO
+3.1. Não será considerada Informação Confidencial aquela que:
+(a) Já era de domínio público no momento da revelação;
+(b) Tornou-se de domínio público após a revelação, sem culpa da Parte Receptora;
+(c) Foi recebida legalmente de um terceiro não obrigado por dever de sigilo;
+(d) Foi desenvolvida independentemente pela Parte Receptora sem uso da Informação Confidencial.
+
+CLÁUSULA 4: REVELAÇÃO OBRIGATÓRIA
+4.1. Caso a Parte Receptora seja obrigada por lei, ordem judicial ou segredo de justiça a revelar Informações Confidenciais, deverá notificar imediatamente a Parte Reveladora.
+4.2. A Parte Receptora deverá envidar seus melhores esforços para limitar a revelação.
+
+CLÁUSULA 5: PROTEÇÃO DE DADOS (LGPD)
+5.1. Caso as Informações Confidenciais incluam dados pessoais (como CPF, RG, dados bancários ou dados sensíveis de saúde), a Parte Receptora atuará como Operadora.
+5.2. A Parte Receptora se obriga a cumprir todas as normas da LGPD.
+5.3. A violação desta cláusula será considerada uma violação grave.
+
+CLÁUSULA 6: VALORES E PROPRIEDADE
+6.1. As Partes reconhecem que a Informação Confidencial possui alto valor comercial.
+6.2. Toda Informação Confidencial permanece propriedade exclusiva da Parte Reveladora.
+6.3. Este Acordo não concede qualquer licença ou direito de propriedade intelectual.
+
+CLÁUSULA 7: MULTA E PENALIDADES
+7.1. A violação de qualquer cláusula deste Acordo sujeitará a Parte infratora a uma multa não compensatória.
+7.2. O valor da multa é fixado em R$ 1.000.000,00 (um milhão de reais) por violação.
+7.3. A multa não exclui a obrigação de indenizar perdas e danos suplementares.
+7.4. O valor da multa se justifica pelo potencial dano irreparável à Parte Reveladora.
+
+CLÁUSULA 8: PRAZO E DEVOLUÇÃO
+8.1. O dever de sigilo perdurará por 5 (cinco) anos após o término deste Acordo.
+8.2. Ao término das negociações, a Parte Receptora deverá, mediante solicitação, devolver ou destruir todas as Informações ConfidenciaIS.
+
+CLÁUSULA 9: FORO
+9.1. Fica eleito o Foro da Comarca da Capital para dirimir quaisquer controvérsias deste Acordo sigiloso.
+
+E, por estarem justas e contratadas, assinam este Acordo em duas vias.
+
+(Assinatura - Empresa Alfa S.A.)
+(Assinatura - Empresa Beta Ltda.)
+
+---
+(Linhas 80 a 100 preenchidas com simulação de metadados e avisos)
+Documento ID: NDA-FX-2025-001
+Status: Final (Para Assinatura)
+Classificação: Estritamente Confidencial
+Acesso: Apenas Diretoria e Jurídico
+Não copiar. Não imprimir. Não encaminhar.
+Violação deste documento aciona a Cláusula 7.
+Contém dados sensíveis (LGPD).
+Contém segredo comercial.
+(Linha 89)
+(Linha 90)
+(Linha 91)
+(Linha 92)
+(Linha 93)
+(Linha 94)
+(Linha 95)
+(Linha 96)
+(Linha 97)
+(Linha 98)
+(Linha 99)
+(Linha 100 - Fim do Documento Confidencial)
